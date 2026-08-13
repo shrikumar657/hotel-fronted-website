@@ -1,4 +1,4 @@
-# Grand Horizon Hotel Website
+# Hotel fronted Website
 
 A simple responsive hotel website created using HTML and CSS.
 
